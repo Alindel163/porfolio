@@ -35,6 +35,7 @@
                 { "type": "webgl", "title": "Bacterias - beta", "path": "assets/Games/bacterias/index.html",
                   "newTab": true,
                  "description": "Solve simple puzzles to guide a colony of bacteria out of the test container. Use WASD to move the star, and the bacteria will follow it.",
+
                   "buttonText": "Play Bacterias"
                 }
             ]
