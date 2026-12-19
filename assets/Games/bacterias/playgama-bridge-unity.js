@@ -142,14 +142,14 @@ function initializeBridge() {
             }
 
             let unityLoader = document.createElement('script')
-            unityLoader.src = 'Build/d31db744a03d03181b9b35383942d97f.loader.js'
+            unityLoader.src = 'Build/8c94942e7302ab9883e2468f3e6998e7.loader.js'
             unityLoader.onload = () => {
                 createUnityInstance(
                     CANVAS,
                     {
-                        dataUrl: 'Build/f10607adec630b5a5b55f91b84aa8378.data',
-                        frameworkUrl: 'Build/b0fcdcf638eb1ec4182c35958d0faf70.framework.js',
-                        codeUrl: 'Build/c95b54760301258f05be37089c77c55b.wasm',
+                        dataUrl: 'Build/6864f2205fb04f35855066d58018b188.data.unityweb',
+                        frameworkUrl: 'Build/5c083a3240927da35897e01a5dd6c57b.framework.js.unityweb',
+                        codeUrl: 'Build/dd3b1edc0d55a9d4a327da6a161818ef.wasm.unityweb',
                         streamingAssetsUrl: 'StreamingAssets',
                         companyName: 'Alindel222',
                         productName: 'Bacterias2D',
