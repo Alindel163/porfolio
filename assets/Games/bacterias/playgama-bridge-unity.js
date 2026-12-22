@@ -142,14 +142,14 @@ function initializeBridge() {
             }
 
             let unityLoader = document.createElement('script')
-            unityLoader.src = 'Build/c4bb9fe0354fefb48a8dcfcc021361c3.loader.js'
+            unityLoader.src = 'Build/4d4eaf8fb1efa11c5d00328fb70a01e9.loader.js'
             unityLoader.onload = () => {
                 createUnityInstance(
                     CANVAS,
                     {
-                        dataUrl: 'Build/6f952a62c20b3a7a01dd9b5d29969de1.data.unityweb',
+                        dataUrl: 'Build/a96f63af93d9c036dbc1bd2f40c885e5.data.unityweb',
                         frameworkUrl: 'Build/7d8fe2539bf47bff9393e028b8db5453.framework.js.unityweb',
-                        codeUrl: 'Build/a811839ceced4211c7b671a1d4bf95f0.wasm.unityweb',
+                        codeUrl: 'Build/95950c2d26eb6742fef7b0c50792fe12.wasm.unityweb',
                         streamingAssetsUrl: 'StreamingAssets',
                         companyName: 'Alindel222',
                         productName: 'Dancing Cells',
