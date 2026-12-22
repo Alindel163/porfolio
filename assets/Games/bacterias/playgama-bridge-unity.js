@@ -142,17 +142,17 @@ function initializeBridge() {
             }
 
             let unityLoader = document.createElement('script')
-            unityLoader.src = 'Build/8c94942e7302ab9883e2468f3e6998e7.loader.js'
+            unityLoader.src = 'Build/4d4eaf8fb1efa11c5d00328fb70a01e9.loader.js'
             unityLoader.onload = () => {
                 createUnityInstance(
                     CANVAS,
                     {
-                        dataUrl: 'Build/6864f2205fb04f35855066d58018b188.data.unityweb',
-                        frameworkUrl: 'Build/5c083a3240927da35897e01a5dd6c57b.framework.js.unityweb',
-                        codeUrl: 'Build/dd3b1edc0d55a9d4a327da6a161818ef.wasm.unityweb',
+                        dataUrl: 'Build/db3d07a2c298fdfa3c79598beb89772e.data.unityweb',
+                        frameworkUrl: 'Build/7d8fe2539bf47bff9393e028b8db5453.framework.js.unityweb',
+                        codeUrl: 'Build/95950c2d26eb6742fef7b0c50792fe12.wasm.unityweb',
                         streamingAssetsUrl: 'StreamingAssets',
                         companyName: 'Alindel222',
-                        productName: 'Bacterias2D',
+                        productName: 'Dancing Cells',
                         productVersion: '1.0',
                         // matchWebGLToCanvasSize: false, // Uncomment this to separately control WebGL canvas render size and DOM element size.
                         // devicePixelRatio: 1, // Uncomment this to override low DPI rendering on high DPI displays.
